@@ -251,8 +251,13 @@ p {
 
 #nav-resume .external-indicator {
   margin-left: auto;
+  margin-right: 0.75rem;
+  flex: none;
+  width: 1.05em;
+  height: 1.05em;
+  /* Box-centered sits above the text's optical center, which is pulled down by the lowercase letters */
+  transform: translateY(0.18em);
   opacity: 0.8;
-  padding-right: 0.4rem;
 }
 
 /* Ensure consistent left alignment for all sidebar nav items */

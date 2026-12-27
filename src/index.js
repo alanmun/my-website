@@ -5,7 +5,7 @@ import { marked } from 'marked';
  */
 
 const BLOG_INDEX_URL = '/assets/blogs/index.json';
-const RESUME_URL = 'https://docs.google.com/document/d/1k2DykOWzGUJDyEUucN_9BKA7eyEeuJnOn75vVY4Cdjs/edit?tab=t.0';
+const RESUME_URL = 'https://docs.google.com/document/d/1UR4Ex3Sqwaa0eP0Eb95Z6kfUhhULo4egNUDImWKox00/edit?tab=t.0';
 const GISCUS_CONFIG = {
   repo: import.meta.env.VITE_GISCUS_REPO || '',
   repoId: import.meta.env.VITE_GISCUS_REPO_ID || '',
